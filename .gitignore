@@ -19,3 +19,7 @@ __pycache__/
 # iPad demo build and headless check output
 /dist-ipad/
 /scripts/ipad/out/
+
+# Native iPad app: made from ios/project.yml by xcodegen
+/ios/Curlown.xcodeproj/
+/ios/Info.plist
